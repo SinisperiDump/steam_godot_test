@@ -7,6 +7,7 @@ extends Control
 @onready var connection_type: Label = $Control/ConnectionType
 @onready var line_edit: LineEdit = $Control/LineEdit
 @onready var lobby_label: Label = $Control/LobbyLabel
+@onready var load_chat: Button = $Control/LoadChat
 
 
 # Called when the node enters the scene tree for the first time.
@@ -17,17 +18,16 @@ func _ready() -> void:
 	connect_with_enet.pressed.connect(_on_connect_with_enet_pressed)
 	NetworkManager.lobby_created.connect(_on_lobby_created)
 	NetworkManager.lobby_joined.connect(_on_lobby_joined)
+	load_chat.pressed.connect(func() -> void: load_chat_scene())
 	
 	
 
 
 func _on_host_pressed() -> void:
 	NetworkManager.host_game()
-	load_chat_scene()
 
 func _on_join_pressed() -> void:
 	NetworkManager.join_lobby(int(line_edit.text))
-	load_chat_scene()
 	
 func _on_connect_with_steam_pressed() -> void:
 	NetworkManager.connect_with_steam()

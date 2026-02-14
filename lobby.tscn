@@ -78,6 +78,14 @@ offset_right = 876.5
 offset_bottom = 629.0
 select_all_on_focus = true
 
+[node name="LoadChat" type="Button" parent="Control" unique_id=1995522672]
+layout_mode = 0
+offset_left = 946.0
+offset_top = 499.0
+offset_right = 1032.0
+offset_bottom = 530.0
+text = "Load Chat"
+
 [node name="Chat" parent="." unique_id=1803891005 instance=ExtResource("2_xrgmn")]
 visible = false
 layout_mode = 1
