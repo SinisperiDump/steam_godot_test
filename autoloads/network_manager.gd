@@ -27,12 +27,16 @@ func _on_lobby_joined(lobby_id: int, _perminssions: int, _locked: bool, response
 				peer.create_client(user_id)
 				multiplayer.multiplayer_peer = peer
 				lobby_joined.emit(Steam.getPersonaName())
+		else:
+			print("user is host attempting to joingasdf")
 
 
 
 func _on_peer_connected(id: int) -> void:
 	if peer is ENetMultiplayerPeer:
 		lobby_joined.emit("Enet User")
+	else:
+		print("someone connected")
 	
 
 
