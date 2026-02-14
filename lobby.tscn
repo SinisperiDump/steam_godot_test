@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://d0hgc77lmsy0w"]
+
+[ext_resource type="Script" uid="uid://jgeghh6hqki2" path="res://scripts/lobby.gd" id="1_ll2xe"]
+[ext_resource type="PackedScene" uid="uid://cuydn8jdilw23" path="res://chat.tscn" id="2_xrgmn"]
+
+[node name="Lobby" type="Control" unique_id=977007824]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ll2xe")
+
+[node name="Control" type="Control" parent="." unique_id=926788747]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LobbyLabel" type="Label" parent="Control" unique_id=383375759]
+layout_mode = 0
+offset_left = 157.0
+offset_top = 1.0
+offset_right = 197.0
+offset_bottom = 24.0
+
+[node name="LobbyIDLabel" type="Label" parent="Control" unique_id=1779690626]
+layout_mode = 0
+offset_left = 821.0
+offset_top = 5.0
+offset_right = 861.0
+offset_bottom = 28.0
+
+[node name="Host" type="Button" parent="Control" unique_id=1817096232]
+layout_mode = 0
+offset_left = 508.0
+offset_top = 297.0
+offset_right = 552.0
+offset_bottom = 328.0
+text = "Host"
+
+[node name="ConectWithSteam" type="Button" parent="Control" unique_id=1897089320]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 419.0
+offset_right = 184.0
+offset_bottom = 450.0
+text = "Connect With Steam"
+
+[node name="ConectWithENET" type="Button" parent="Control" unique_id=1454491399]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 329.0
+offset_right = 173.0
+offset_bottom = 360.0
+text = "Connect With Enet"
+
+[node name="Join" type="Button" parent="Control" unique_id=1441439501]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 465.0
+offset_right = 559.0
+offset_bottom = 496.0
+text = "Jpoin"
+
+[node name="ConnectionType" type="Label" parent="Control" unique_id=1548723098]
+layout_mode = 0
+offset_left = 512.0
+offset_top = 57.0
+offset_right = 552.0
+offset_bottom = 80.0
+
+[node name="LineEdit" type="LineEdit" parent="Control" unique_id=1988046792]
+layout_mode = 0
+offset_left = 238.0
+offset_top = 598.0
+offset_right = 876.5
+offset_bottom = 629.0
+select_all_on_focus = true
+
+[node name="Chat" parent="." unique_id=1803891005 instance=ExtResource("2_xrgmn")]
+visible = false
+layout_mode = 1
